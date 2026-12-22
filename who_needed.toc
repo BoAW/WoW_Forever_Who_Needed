@@ -1,0 +1,27 @@
+## Interface: 16001
+## Version: 0.1.0
+## Title: Who Needed
+## Notes: Shows who chose Need, Greed or Pass on each item rolled on, keeps a history of the rolls and lets you change the look of its windows. Open with /whoneeded
+## Notes-deDE: Zeigt, wer bei jedem ausgewürfelten Gegenstand Bedarf, Gier oder Passen gewählt hat, speichert einen Verlauf der Würfe und lässt dich das Aussehen der Fenster ändern. Öffnen mit /whoneeded
+## Notes-frFR: Affiche qui a choisi Besoin, Cupidité ou Passer pour chaque objet tiré au sort, garde un historique des tirages et permet de changer l'apparence de ses fenêtres. Ouvrir avec /whoneeded
+## Notes-koKR: 주사위를 굴린 각 아이템에 누가 입찰, 차비 또는 포기를 선택했는지 보여 주고, 주사위 기록을 저장하며, 창의 모양을 바꿀 수 있습니다. /whoneeded로 엽니다
+## Notes-ptBR: Mostra quem escolheu Necessidade, Ganância ou Passar em cada item disputado, guarda um histórico das disputas e permite mudar a aparência das janelas. Abra com /whoneeded
+## Notes-ruRU: Показывает, кто выбрал «Мне это нужно», «Не откажусь» или «Отказаться» для каждого разыгрываемого предмета, хранит историю розыгрышей и позволяет менять вид окон. Открыть: /whoneeded
+## Notes-zhCN: 显示每件掷骰物品上谁选择了需求、贪婪或放弃，保存掷骰历史，并可更改窗口外观。用/whoneeded打开
+## Notes-zhTW: 顯示每件擲骰物品上誰選擇了需求、貪婪或放棄，保存擲骰歷史，並可更改視窗外觀。用/whoneeded開啟
+## SavedVariables: WhoNeededDB
+
+locales\locales.lua
+locales\enUS.lua
+locales\deDE.lua
+locales\frFR.lua
+locales\koKR.lua
+locales\ptBR.lua
+locales\ruRU.lua
+locales\zhCN.lua
+locales\zhTW.lua
+who_needed.lua
+widgets.lua
+rolls.lua
+share.lua
+main_window.lua
